@@ -1,0 +1,114 @@
+:root {
+  --primary-font: "Lexend", sans-serif;
+  --color-black: #1a1e26;
+  --color-white: #ffffff;
+  --color-gray: #717378;
+  --color-assh: #9d9ea2;
+  --color-green: #17af26;
+  --color-forest: #05422c;
+}
+
+.choose-weed__inner {
+  padding: 64px 0 0;
+}
+.choose-weed__inner .product-card__img {
+  padding: 20px 19px;
+}
+.choose-weed__inner .product-card__img::after {
+  bottom: -150px;
+}
+.choose-weed__inner .product-card__img img {
+  width: 120px;
+  height: 120px;
+}
+.choose-weed__inner .product-card__text {
+  height: calc(100% - 184px);
+}
+.choose-weed__inner .product-card {
+  height: auto;
+  flex: 1 0 45%;
+  max-width: calc(50% - 12px);
+}
+.choose-weed__inner .product-card__stockout_white {
+  background: rgba(26, 30, 38, 0.3);
+  color: var(--color-white);
+  padding: 13.5px 24.5px;
+}
+
+.choose-weed__title {
+  margin-bottom: 24px;
+}
+.choose-weed__title h2 {
+  text-transform: uppercase;
+}
+
+.choose-weed__btn-title {
+  margin-bottom: 24px;
+}
+.choose-weed__btn-title p {
+  font-size: 16px;
+  line-height: 150%;
+  color: #1a1e26;
+}
+
+.choose-weed__btns {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: calc(100% + 48px);
+  overflow-x: auto;
+  margin: 0 -24px;
+  scrollbar-width: none;
+  padding-left: 24px;
+}
+.choose-weed__btns a {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 150%;
+  color: #1a1e26;
+  padding: 10px 20px;
+  border: 1px solid #f4f4f4;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  justify-content: center;
+}
+.choose-weed__btns a.active {
+  background: #f2f6f4;
+  color: #05422c;
+  border: 1px solid #05422c;
+}
+
+.choose-weed__btn-wrapper {
+  margin-bottom: 42px;
+}
+
+.choose-weed__product-wrapper {
+  display: flex;
+  gap: 32px 24px;
+  flex-wrap: wrap;
+}
+
+.choose-weed__item {
+  display: none;
+}
+.choose-weed__item.active {
+  display: block;
+}
+
+@media (min-width: 1024px) {
+  .choose-weed__inner {
+    padding: 160px 0 0;
+  }
+  .choose-weed__title {
+    margin-bottom: 64px;
+  }
+  .choose-weed__btn-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+}
+
+/*# sourceMappingURL=compile.css.map */
